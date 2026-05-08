@@ -9,3 +9,15 @@ jobs:
     steps:
       - name: Print Message
         run: echo "Hello From Github Actions"
+
+      - name: show Date
+        run: date
+
+      - name: List Files
+        run: ls -la
+
+      - name: Current directory
+        run: pwd
+      
+      - name: show linux version
+        run: uname -a
